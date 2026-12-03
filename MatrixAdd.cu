@@ -43,7 +43,7 @@ int main() {
 
     for (int row = 0; row < 3; row++) {
         for (int col = 0; col < 3; col++) {
-            printf("%d ", c[row * rows + col]);
+            printf("%d ", c[row * cols + col]);
         }
         printf("\n");
     }
